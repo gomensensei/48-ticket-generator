@@ -1,5 +1,8 @@
 {
   "ja": {
+    "stage_hint": "券面の文字やロゴをクリックして編集できます",
+    "stage_hint_mobile": "下の項目から券面を編集できます",
+    "stage_theme": "ライト・ダークモードの切り替え",
     "site_title": "AKB48劇場チケットジェネレーター",
     "download_button": "ダウンロード",
     "share_x_twitter": "X(Twitter)でシェア",
@@ -113,6 +116,9 @@
     "privacy_promise": "同意なしにあなたのデータを公開しません。"
   },
   "zh-TW": {
+    "stage_hint": "按一下票面上的文字或圖案即可編輯",
+    "stage_hint_mobile": "選擇下方項目，設定票面內容",
+    "stage_theme": "切換明暗模式",
     "site_title": "AKB48劇場門票生成器",
     "download_button": "列印下載",
     "share_x_twitter": "在 X 上分享",
@@ -226,6 +232,9 @@
     "privacy_promise": "未經你同意，不會公開你的資料。"
   },
   "en": {
+    "stage_hint": "Click text or artwork on the ticket to edit it",
+    "stage_hint_mobile": "Choose a section below to edit the ticket",
+    "stage_theme": "Toggle light and dark mode",
     "site_title": "AKB48 Theater Ticket Generator",
     "download_button": "Download",
     "share_x_twitter": "Share on X",
@@ -339,6 +348,9 @@
     "privacy_promise": "We will not make your data public without your consent."
   },
   "zh-CN": {
+    "stage_hint": "点击票面上的文字或图案即可编辑",
+    "stage_hint_mobile": "选择下方项目，设置票面内容",
+    "stage_theme": "切换明暗模式",
     "site_title": "AKB48劇場門票生成器",
     "download_button": "打印下载",
     "share_x_twitter": "在 X 上分享",
@@ -452,6 +464,9 @@
     "privacy_promise": "未经你同意，不会公开你的资料。"
   },
   "ko": {
+    "stage_hint": "티켓의 글자나 그림을 클릭하면 편집할 수 있어요",
+    "stage_hint_mobile": "아래 항목을 선택해 티켓을 편집하세요",
+    "stage_theme": "밝은 모드와 어두운 모드 전환",
     "site_title": "48 티켓 생성기",
     "download_button": "다운로드",
     "share_x_twitter": "X (Twitter)에서 공유",
@@ -565,6 +580,9 @@
     "privacy_promise": "동의 없이 데이터를 공개하지 않습니다."
   },
   "th": {
+    "stage_hint": "คลิกข้อความหรือรูปบนตั๋วเพื่อแก้ไข",
+    "stage_hint_mobile": "เลือกหัวข้อด้านล่างเพื่อแก้ไขตั๋ว",
+    "stage_theme": "สลับโหมดสว่างและโหมดมืด",
     "site_title": "เครื่องสร้างตั๋ว 48",
     "download_button": "ดาวน์โหลด",
     "share_x_twitter": "แชร์บน X",
@@ -678,6 +696,9 @@
     "privacy_promise": "เราจะไม่เปิดเผยข้อมูลของคุณต่อสาธารณะโดยไม่ได้รับความยินยอมจากคุณ"
   },
   "id": {
+    "stage_hint": "Klik teks atau gambar pada tiket untuk mengeditnya",
+    "stage_hint_mobile": "Pilih bagian di bawah untuk mengedit tiket",
+    "stage_theme": "Beralih antara mode terang dan gelap",
     "site_title": "Pembuat Tiket 48",
     "download_button": "Unduh",
     "share_x_twitter": "Bagikan di X",

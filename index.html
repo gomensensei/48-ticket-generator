@@ -21,6 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="tool48-install.css?v=20260706-security">
+    <link rel="stylesheet" href="stage.css?v=20261219">
 </head>
 <body>
 
@@ -39,7 +40,7 @@
                 <option value="th">ไทย</option>
                 <option value="id">Bahasa Indonesia</option>
             </select>
-            <button class="tool-btn" id="themeToggleBtn"><i data-lucide="moon"></i></button>
+            <button class="tool-btn" id="themeToggleBtn"><span class="stage-sr" data-i18n="stage_theme">Toggle light and dark mode</span><i data-lucide="moon"></i></button>
             <div class="account-shell">
                 <button class="tool-btn account-toggle" id="accountToggleBtn" type="button" aria-haspopup="dialog" aria-expanded="false">
                     <i data-lucide="user-circle"></i><span data-i18n="accountNavGuest">Account</span>
@@ -70,6 +71,12 @@
                 <div class="member-avatar-wrap"><img src="" id="memberAvatar" alt="Avatar"></div>
                 <h2 id="memberName"></h2>
             </div>
+
+            <p class="stage-hint">
+                <i data-lucide="mouse-pointer-click"></i>
+                <span data-i18n="stage_hint">Click text or artwork on the ticket to edit it</span>
+                <span data-i18n="stage_hint_mobile">Choose a section below to edit the ticket</span>
+            </p>
 
             <div class="canvas-wrapper" id="canvasWrapper">
                 <canvas id="ticketCanvas"></canvas>
@@ -371,19 +378,19 @@
         <div id="mobileScrollHint" class="scroll-hint-mobile"><i data-lucide="chevrons-down"></i></div>
 
         <nav class="icon-nav glass">
-            <div class="nav-item-wrap"><div class="nav-icon" data-target="sec-save"><i data-lucide="save"></i><span data-i18n="save_settings">Save</span></div></div>
-            <div class="nav-item-wrap"><div class="nav-icon" data-target="sec-member"><i data-lucide="user"></i><span data-i18n="member_color">神推設定</span></div></div>
-            <div class="nav-item-wrap"><div class="nav-icon" data-target="sec-bg"><i data-lucide="image"></i><span data-i18n="background_settings">背景設定</span></div></div>
-            <div class="nav-item-wrap"><div class="nav-icon" data-target="sec-logo"><i data-lucide="type"></i><span data-i18n="logo_settings">標誌設定</span></div></div>
-            <div class="nav-item-wrap"><div class="nav-icon" data-target="sec-event"><i data-lucide="calendar-heart"></i><span data-i18n="event_birthday">公演資訊</span></div></div>
-            <div class="nav-item-wrap"><div class="nav-icon" data-target="sec-date"><i data-lucide="hash"></i><span data-i18n="date_number">日期編號</span></div></div>
-            <div class="nav-item-wrap"><div class="nav-icon" data-target="sec-qr"><i data-lucide="qr-code"></i><span data-i18n="qr_others">QR設定</span></div></div>
-            <div class="nav-item-wrap"><div class="nav-icon" data-target="sec-others"><i data-lucide="more-horizontal"></i><span data-i18n="others_settings">その他</span></div></div>
+            <div class="nav-item-wrap"><button type="button" class="nav-icon" data-target="sec-member" aria-controls="sec-member"><i data-lucide="user"></i><span data-i18n="member_color">神推設定</span></button></div>
+            <div class="nav-item-wrap"><button type="button" class="nav-icon" data-target="sec-bg" aria-controls="sec-bg"><i data-lucide="image"></i><span data-i18n="background_settings">背景設定</span></button></div>
+            <div class="nav-item-wrap"><button type="button" class="nav-icon" data-target="sec-logo" aria-controls="sec-logo"><i data-lucide="type"></i><span data-i18n="logo_settings">標誌設定</span></button></div>
+            <div class="nav-item-wrap"><button type="button" class="nav-icon" data-target="sec-event" aria-controls="sec-event"><i data-lucide="calendar-heart"></i><span data-i18n="event_birthday">公演資訊</span></button></div>
+            <div class="nav-item-wrap"><button type="button" class="nav-icon" data-target="sec-date" aria-controls="sec-date"><i data-lucide="hash"></i><span data-i18n="date_number">日期編號</span></button></div>
+            <div class="nav-item-wrap"><button type="button" class="nav-icon" data-target="sec-qr" aria-controls="sec-qr"><i data-lucide="qr-code"></i><span data-i18n="qr_others">QR設定</span></button></div>
+            <div class="nav-item-wrap"><button type="button" class="nav-icon" data-target="sec-others" aria-controls="sec-others"><i data-lucide="more-horizontal"></i><span data-i18n="others_settings">その他</span></button></div>
             
+            <div class="nav-item-wrap"><button type="button" class="nav-icon" data-target="sec-save" aria-controls="sec-save"><i data-lucide="save"></i><span data-i18n="save_settings">Save</span></button></div>
             <div class="nav-item-wrap special-link" style="margin-top:auto;">
-                <div class="nav-icon" onclick="window.open('https://gomensensei.github.io/AKB-MBTI-with-wota/','_blank')">
+                <button type="button" class="nav-icon" onclick="window.open('https://gomensensei.github.io/AKB-MBTI-with-wota/','_blank')">
                     <i data-lucide="sparkles"></i><span data-i18n="mbti_link">MBTI性格鑑定</span>
-                </div>
+                </button>
             </div>
         </nav>
     </main>
@@ -418,7 +425,7 @@
     <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="tool48-security.js?v=20260706-security" defer></script>
-    <script src="script.js?v=20260704-mobile-export" defer></script>
+    <script src="script.js?v=20261219" defer></script>
     <script src="tool48-install.js?v=20260706-security" defer></script>
 </body>
 </html>

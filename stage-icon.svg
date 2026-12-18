@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 120" fill="none">
+<defs>
+ <path id="star" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z" fill="#ffda60" stroke="#39315c" stroke-width="2.4"/>
+ <path id="heart" d="M0 11C-26-4-8-18 0-8C8-18 26-4 0 11Z"/>
+ <path id="pass" d="M-46-29H46Q51-29 51-24V-9a9 9 0 0 0 0 18V24q0 5-5 5H-46q-5 0-5-5V9a9 9 0 0 0 0-18V-24q0-5 5-5Z"/>
+</defs>
+<ellipse cx="72" cy="108" rx="45" ry="5" fill="#443565" opacity=".12"/>
+<g stroke="#373053" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(67 50) rotate(13)"><use href="#pass" fill="#87d9ff"/>
+ <path d="M-31-18H34M-31 18H34" stroke="white"/></g>
+ <g transform="translate(72 66) rotate(-14)">
+  <use href="#pass" fill="#ff84ac"/>
+  <path d="M-38-21H18V21H-38V13Q-27 0-38-13Z" fill="#fff5de" stroke-width="2.5"/>
+  <path d="M26-27V27" stroke-dasharray="4 6" stroke-width="2.4"/>
+  <path d="M33-15h8m-8 6h8m-8 5h8m-8 8h8m-8 5h8m-8 6h8" stroke-width="2.6"/>
+  <path d="m-9-15 5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1Z" fill="#ffd552" stroke-width="2.6"/>
+ </g>
+ <use href="#star" x="117" y="19"/><use href="#star" x="18" y="33"/><use href="#star" x="125" y="93"/>
+</g></svg>

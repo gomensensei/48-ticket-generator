@@ -49,7 +49,7 @@ function getCloudActionErrorMessage(error) {
 
 async function loadLanguages() {
     try {
-        const response = await fetch('langs.json');
+        const response = await fetch('langs.json?v=20261219');
         langs = await response.json();
         
         let sysLang = navigator.language || navigator.userLanguage;
